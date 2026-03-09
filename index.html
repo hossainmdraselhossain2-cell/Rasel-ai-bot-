@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Trading Strategy Scanner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Trading Strategy Scanner</h1>
+
+<div class="box">
+
+<p><b>Time Frame: 1 Minute</b></p>
+
+<label>Candle Number</label>
+<input type="number" id="candleno" placeholder="Enter Candle Number">
+
+<label>Candle 1</label>
+<select id="c1">
+<option value="green">Green</option>
+<option value="red">Red</option>
+</select>
+
+<label>Candle 2</label>
+<select id="c2">
+<option value="green">Green</option>
+<option value="red">Red</option>
+</select>
+
+<label>Candle 3</label>
+<select id="c3">
+<option value="green">Green</option>
+<option value="red">Red</option>
+</select>
+
+<button onclick="analyze()">Analyze Strategy</button>
+
+<div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
